@@ -1,0 +1,6 @@
+name = "Wolff"
+author = "Singan"
+version = "1.0.0"
+license = "MIT"
+description = "A wolf-themed addon for following targets with style."
+notes = "Howl at the moon with Wolff!"

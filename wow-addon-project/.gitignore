@@ -1,0 +1,34 @@
+# WoW Addon Project .gitignore
+
+# Lua bytecode
+*.luac
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Build outputs
+build/
+dist/
+*.zip
+
+# Temporary files
+*.tmp
+*.log
+
+# Package lock files (only if using npm/yarn)
+node_modules/
+package-lock.json
+yarn.lock
+
+# WoW Folder Backups
+*_backup/
+*_old/

@@ -1,0 +1,11 @@
+## Interface: 20505
+## Title: Woff
+## Notes: A wolf-themed addon for following targets with style.
+## Version: 1.0.0
+## Author: YourName
+## Dependencies: 
+
+## Files:
+src/config.lua
+src/utils.lua
+src/main.lua

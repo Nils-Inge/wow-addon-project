@@ -1,0 +1,25 @@
+name: Validate WoW Addon Project
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+
+jobs:
+  lua-syntax:
+    name: Lua Syntax Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lua 5.1
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lua5.1
+      - name: Validate Lua syntax
+        run: |
+          find . -type f -name '*.lua' -not -path './.git/*' -print | sort | while read -r file; do
+            echo "Checking $file"
+            lua5.1 -p "$file"
+          done

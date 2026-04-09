@@ -1,0 +1,13 @@
+## Interface: 20505
+## Title: Wolff
+## Notes: A wolf-themed addon for following targets with style.
+## Version: 1.0.0
+## Author: Singan
+## Dependencies: 
+## SavedVariables: WolffDB
+
+## Files:
+src/common.lua
+src/config.lua
+src/utils.lua
+src/main.lua
